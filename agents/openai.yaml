@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Task Watchdog"
+  short_description: "Nudge and recover stalled Codex tasks in place"
+  default_prompt: "Use $codex-task-watchdog to verify stalled local Codex tasks, nudge once, and safely pause-resume the same task when needed."

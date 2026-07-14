@@ -1,0 +1,67 @@
+[
+  {
+    "name": "recent-healthy-work",
+    "expected_action": "skip",
+    "facts": {"status": "active", "turn_status": "inProgress", "age_minutes": 4, "session_age_minutes": 4, "running_tool": false, "minutes_since_nudge": null, "minutes_since_pause": null, "recovery_pending": false, "interrupt_available": false, "evidence_consistent": true, "query_failed": false, "is_watchdog": false}
+  },
+  {
+    "name": "observation-window",
+    "expected_action": "observe",
+    "facts": {"status": "active", "turn_status": "inProgress", "age_minutes": 9, "session_age_minutes": 9, "running_tool": false, "minutes_since_nudge": null, "minutes_since_pause": null, "recovery_pending": false, "interrupt_available": false, "evidence_consistent": true, "query_failed": false, "is_watchdog": false}
+  },
+  {
+    "name": "confirmed-stall",
+    "expected_action": "nudge",
+    "facts": {"status": "active", "turn_status": "inProgress", "age_minutes": 16, "session_age_minutes": 16, "running_tool": false, "minutes_since_nudge": null, "minutes_since_pause": null, "recovery_pending": false, "interrupt_available": false, "evidence_consistent": true, "query_failed": false, "is_watchdog": false}
+  },
+  {
+    "name": "running-image-generation-under-pressure",
+    "expected_action": "skip",
+    "facts": {"status": "active", "turn_status": "inProgress", "age_minutes": 35, "session_age_minutes": 35, "running_tool": true, "minutes_since_nudge": 23, "minutes_since_pause": null, "recovery_pending": false, "interrupt_available": true, "evidence_consistent": true, "query_failed": false, "is_watchdog": false}
+  },
+  {
+    "name": "wait-between-nudge-and-pause",
+    "expected_action": "observe",
+    "facts": {"status": "active", "turn_status": "inProgress", "age_minutes": 17, "session_age_minutes": 17, "running_tool": false, "minutes_since_nudge": 5, "minutes_since_pause": null, "recovery_pending": false, "interrupt_available": false, "evidence_consistent": true, "query_failed": false, "is_watchdog": false}
+  },
+  {
+    "name": "pause-with-native-interrupt",
+    "expected_action": "interrupt",
+    "facts": {"status": "active", "turn_status": "inProgress", "age_minutes": 22, "session_age_minutes": 22, "running_tool": false, "minutes_since_nudge": 10, "minutes_since_pause": null, "recovery_pending": false, "interrupt_available": true, "evidence_consistent": true, "query_failed": false, "is_watchdog": false}
+  },
+  {
+    "name": "pause-without-native-interrupt",
+    "expected_action": "manual_pause",
+    "facts": {"status": "active", "turn_status": "inProgress", "age_minutes": 22, "session_age_minutes": 22, "running_tool": false, "minutes_since_nudge": 10, "minutes_since_pause": null, "recovery_pending": false, "interrupt_available": false, "evidence_consistent": true, "query_failed": false, "is_watchdog": false}
+  },
+  {
+    "name": "renudge-unacknowledged-pause",
+    "expected_action": "renudge",
+    "facts": {"status": "active", "turn_status": "inProgress", "age_minutes": 27, "session_age_minutes": 1, "running_tool": false, "minutes_since_nudge": 15, "minutes_since_pause": 5, "recovery_pending": true, "interrupt_available": false, "evidence_consistent": true, "query_failed": false, "is_watchdog": false}
+  },
+  {
+    "name": "resume-after-interruption",
+    "expected_action": "resume",
+    "facts": {"status": "idle", "turn_status": "interrupted", "age_minutes": 22, "session_age_minutes": 1, "running_tool": false, "minutes_since_nudge": 10, "minutes_since_pause": 1, "recovery_pending": true, "interrupt_available": false, "evidence_consistent": true, "query_failed": false, "is_watchdog": false}
+  },
+  {
+    "name": "conflicting-thread-state",
+    "expected_action": "skip",
+    "facts": {"status": "active", "turn_status": "inProgress", "age_minutes": 40, "session_age_minutes": 40, "running_tool": false, "minutes_since_nudge": null, "minutes_since_pause": null, "recovery_pending": false, "interrupt_available": false, "evidence_consistent": false, "query_failed": false, "is_watchdog": false}
+  },
+  {
+    "name": "completed-task",
+    "expected_action": "skip",
+    "facts": {"status": "idle", "turn_status": "completed", "age_minutes": 40, "session_age_minutes": 40, "running_tool": false, "minutes_since_nudge": null, "minutes_since_pause": null, "recovery_pending": false, "interrupt_available": false, "evidence_consistent": true, "query_failed": false, "is_watchdog": false}
+  },
+  {
+    "name": "watchdog-self-task",
+    "expected_action": "skip",
+    "facts": {"status": "active", "turn_status": "inProgress", "age_minutes": 40, "session_age_minutes": 40, "running_tool": false, "minutes_since_nudge": null, "minutes_since_pause": null, "recovery_pending": false, "interrupt_available": false, "evidence_consistent": true, "query_failed": false, "is_watchdog": true}
+  },
+  {
+    "name": "missing-session-evidence",
+    "expected_action": "skip",
+    "facts": {"status": "active", "turn_status": "inProgress", "age_minutes": 40, "session_age_minutes": null, "running_tool": false, "minutes_since_nudge": null, "minutes_since_pause": null, "recovery_pending": false, "interrupt_available": false, "evidence_consistent": true, "query_failed": false, "is_watchdog": false}
+  }
+]
